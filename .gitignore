@@ -1,0 +1,8 @@
+.venv/
+v1/
+dataset/
+models/
+reports/
+__pycache__/
+.vscode/
+*.log
